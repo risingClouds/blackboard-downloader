@@ -2,7 +2,7 @@
 
 [English README](README.md)
 
-这是一个用于从 Blackboard 的 **Needs Grading（需要评分）** 页面批量下载学生提交附件的 Python 命令行工具，适合助教或教师在批改前把待评分作业快速拉取到本地。
+这是一个用于从上海科技大学（ShanghaiTech University）互动教学平台的 **Needs Grading（需要评分）** 页面批量下载学生提交附件的 Python 命令行工具，适合助教或教师在批改前把待评分作业快速拉取到本地。
 
 ## 功能
 

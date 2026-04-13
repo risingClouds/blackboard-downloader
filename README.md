@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md)
 
-A small Python CLI for downloading Blackboard submissions from the **Needs Grading** page. It is designed for TA or instructor workflows where Blackboard only exposes pending submissions through the grading interface and attachments need to be pulled into local folders quickly.
+A small Python CLI for downloading Blackboard submissions from the **Needs Grading** page. It is designed for TA or instructor workflows at **ShanghaiTech University**, where Blackboard exposes pending submissions through the grading interface and attachments often need to be pulled into local folders quickly.
 
 ## Features
 
